@@ -1,0 +1,2 @@
+# Tiny Orbit (com.tinyorbit.game) by Mortevir - authorized sellers of the app's ad inventory (IAB app-ads.txt).
+google.com, pub-6804775524805407, DIRECT, f08c47fec0942fa0
